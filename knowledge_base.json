@@ -1,0 +1,212 @@
+{
+  "Bougainvillea": {
+    "nama_lokal": "Bougenville (Bunga Kertas)",
+    "nama_ilmiah": "Bougainvillea spp.",
+    "famili": "Nyctaginaceae",
+    "asal": "Amerika Selatan (Brasil), tanaman introduksi di Indonesia",
+    "deskripsi_morfologi": "Bougainvillea merupakan tanaman hias berbentuk semak atau merambat. Batangnya berkayu dan memiliki duri. Daunnya berbentuk oval dengan ujung meruncing.",
+    "struktur_mahkota": "Bagian berwarna cerah yang terlihat seperti mahkota sebenarnya merupakan braktea atau daun pelindung. Bunga sejatinya berukuran kecil dan terletak di bagian tengah braktea.",
+    "struktur_bunga": {
+      "bagian_berwarna": "Bagian berwarna cerah (ungu, merah, merah muda, putih) BUKAN mahkota, melainkan daun pelindung (braktea), biasanya 3 helai, bertekstur tipis seperti kertas",
+      "bunga_sejati": "Bunga sejati berukuran kecil, berbentuk tabung, berwarna putih-krem, biasanya 3 bunga di tengah setiap kelompok braktea",
+      "mahkota": "Tidak memiliki mahkota sejati; tabung bunga adalah perhiasan bunga (perigonium) dengan ujung bercuping 5",
+      "benang_sari": "7-8 buah, tersembunyi di dalam tabung",
+      "putik": "1 buah, di dalam tabung bunga"
+    },
+    "ciri_pembeda": "Satu-satunya di antara kelima bunga yang 'kelopak' berwarnanya sebenarnya adalah daun pelindung (braktea) tipis seperti kertas, dengan bunga putih kecil di tengahnya.",
+    "spesies_varietas": [
+      "Bougainvillea glabra",
+      "Bougainvillea spectabilis",
+      "Bougainvillea x buttiana (hibrida)",
+      "Banyak kultivar dengan warna braktea berbeda: ungu, merah, oranye, putih, merah muda, dan dua warna"
+    ],
+    "manfaat": [
+      "Tanaman hias, pagar hidup, dan tanaman rambat",
+      "Ulasan ilmiah melaporkan ekstrak daun dan braktea Bougainvillea spectabilis memiliki aktivitas antiinflamasi (antiradang), antioksidan, antidiabetes, antibakteri, dan antikanker pada penelitian laboratorium (Kaushik dkk., 2023)",
+      "Senyawa aktif yang berperan antara lain flavonoid (misalnya kuersetin), kuinon, dan terpena (Kaushik dkk., 2023)",
+      "Catatan: sebagian besar bukti berasal dari penelitian laboratorium/hewan, belum dari uji klinis pada manusia"
+    ],
+    "manfaat_edukatif": "Mengenalkan perbedaan antara mahkota bunga dan braktea serta fungsi daun pelindung dalam menarik perhatian terhadap bunga.",
+    "fakta_menarik": "Bougainvillea memiliki braktea dengan warna beragam seperti merah muda, ungu, merah, dan putih. Banyak orang mengira bagian berwarna itu kelopak, padahal itu daun yang termodifikasi untuk menarik serangga penyerbuk.",
+    "sumber": [
+      "POWO - Plants of the World Online (Kew), https://powo.science.kew.org",
+      "Kaushik, D., Kumar, M., Proestos, C., Oz, F., Gupta, P., Kumar, A., Kundu, P., Kaur, J., Kumar, V., Anjali, A., & Xiang, J. (2023). A narrative review on the anti-inflammatory efficacy of Bougainvillea spectabilis Willd. and its various applications. Journal of Agriculture and Food Research, 12, 100570."
+    ]
+  },
+  "Hibiscus": {
+    "nama_lokal": "Kembang Sepatu",
+    "nama_ilmiah": "Hibiscus rosa-sinensis",
+    "famili": "Malvaceae",
+    "asal": "Asia tropis (asal liar pastinya belum diketahui), dibudidayakan luas di Indonesia",
+    "deskripsi_morfologi": "Kembang sepatu merupakan perdu tegak setinggi 1-4 m dengan batang berkayu dan bercabang banyak. Daunnya tunggal, berbentuk bulat telur dengan ujung meruncing, tepi bergerigi, dan permukaan mengkilap.",
+    "struktur_mahkota": "Mahkota terdiri dari 5 helai lebar dengan tepi bergelombang. Di tengahnya menjulur tugu benang sari yang panjang, dengan tangkai putik berada di dalam tugu tersebut dan kepala putik bercabang 5 di ujungnya.",
+    "struktur_bunga": {
+      "kelengkapan": "Bunga lengkap: memiliki kelopak, mahkota, benang sari, dan putik",
+      "kelopak_tambahan": "Kelopak tambahan (epikaliks) berupa helai-helai kecil di bawah kelopak",
+      "kelopak": "5 helai menyatu di pangkal, berbentuk lonceng, hijau",
+      "mahkota": "5 helai lebar, tepi bergelombang",
+      "benang_sari": "Banyak, tangkainya menyatu membentuk tabung panjang (tugu benang sari) yang menjulur keluar dari tengah bunga",
+      "putik": "Tangkai putik berada di dalam tabung benang sari, ujungnya bercabang 5 dengan kepala putik berbentuk bulat"
+    },
+    "ciri_pembeda": "Bunga besar dengan 5 mahkota lebar dan tugu benang sari panjang yang menjulur keluar dari tengah bunga; ini ciri khas famili Malvaceae.",
+    "spesies_varietas": [
+      "Banyak kultivar: merah, merah muda, kuning, oranye, putih, mahkota tunggal maupun bertumpuk",
+      "Kerabat: Hibiscus schizopetalus (mahkota berjumbai), Hibiscus syriacus"
+    ],
+    "manfaat": [
+      "Tanaman hias dan pagar hidup",
+      "Antidiabetes: ekstrak daun, akar, dan kelopak menurunkan gula darah pada tikus diabetes; satu studi kecil pada penderita diabetes tipe 2 (2 g serbuk bunga per hari selama 60 hari) melaporkan perbaikan gula darah dan lemak darah (Bala dkk., 2022)",
+      "Menurunkan kolesterol dan trigliserida pada hewan uji (Bala dkk., 2022)",
+      "Penumbuh rambut: ekstrak daun mendorong pertumbuhan rambut pada tikus; inilah dasar penggunaan tradisional daun kembang sepatu untuk perawatan rambut (Bala dkk., 2022)",
+      "Penyembuhan luka, antioksidan, antiinflamasi, dan antimikroba pada penelitian laboratorium/hewan (Bala dkk., 2022)",
+      "Perhatian: penelitian pada hewan menunjukkan efek antifertilitas (mengganggu kehamilan), dan secara tradisional pernah dipakai sebagai peluruh kandungan. Tidak dianjurkan dikonsumsi ibu hamil (Bala dkk., 2022)"
+    ],
+    "manfaat_edukatif": "Contoh bunga lengkap yang bagian-bagiannya mudah diamati (kelopak, mahkota, benang sari, putik), serta mengenalkan tugu benang sari sebagai ciri khas famili Malvaceae.",
+    "fakta_menarik": "Kembang sepatu adalah bunga nasional Malaysia (Bunga Raya).",
+    "sumber": [
+      "POWO - Plants of the World Online (Kew), https://powo.science.kew.org",
+      "Bala, R., Kaur, R., Kaur, B., & Kaur, P. (2022). Hibiscus rosa sinensis Linn.: A phytochemical and pharmacological review. International Journal of Health Sciences, 6(S3), 5165-5193. https://doi.org/10.53730/ijhs.v6nS3.7050"
+    ]
+  },
+  "Ixora": {
+    "nama_lokal": "Soka / Asoka",
+    "nama_ilmiah": "Ixora spp. (umumnya Ixora coccinea dan hibridanya)",
+    "famili": "Rubiaceae",
+    "asal": "Asia Selatan (India dan Sri Lanka)",
+    "deskripsi_morfologi": "Soka merupakan perdu setinggi 1-2 m dengan batang berkayu dan bercabang banyak. Daunnya tunggal, letaknya berhadapan, berbentuk lonjong, kaku, dan mengkilap.",
+    "struktur_mahkota": "Setiap bunga memiliki tabung mahkota yang panjang dan ramping dengan 4 cuping mahkota di ujungnya, membentuk bintang. Puluhan bunga kecil tersusun rapat membentuk rangkaian bulat.",
+    "struktur_bunga": {
+      "kelengkapan": "Bunga lengkap: memiliki kelopak, mahkota, benang sari, dan putik",
+      "susunan": "Puluhan bunga kecil tersusun rapat membentuk gerombolan bulat (rangkaian bunga)",
+      "mahkota": "4 cuping mahkota membentuk bintang/salib di ujung tabung mahkota yang panjang dan ramping",
+      "kelopak": "4 helai sangat kecil",
+      "benang_sari": "4 buah, terletak di mulut tabung mahkota, di antara cuping mahkota",
+      "putik": "1 buah, tangkai putik menjulur keluar dari tabung"
+    },
+    "ciri_pembeda": "Satu-satunya di antara kelima bunga yang mahkotanya berjumlah 4 cuping, dan bunganya kecil-kecil tersusun bergerombol membentuk bulatan.",
+    "spesies_varietas": [
+      "Ixora coccinea (merah, paling umum)",
+      "Varietas kuning, oranye, merah muda, dan putih",
+      "Ixora javanica (soka jawa)",
+      "Soka kerdil/soka jepang (kultivar daun kecil)"
+    ],
+    "manfaat": [
+      "Tanaman hias dan pagar; bunganya kaya nektar sehingga menarik kupu-kupu",
+      "Bunga, daun, akar, dan batang soka digunakan dalam pengobatan Ayurveda dan pengobatan tradisional India; buah yang matang dapat dimakan (Baliga & Kurian, 2012)",
+      "Penelitian melaporkan aktivitas antioksidan, antibakteri, pelindung lambung, pelindung hati, antidiare, dan pereda nyeri pada penelitian laboratorium/hewan (Baliga & Kurian, 2012)",
+      "Bunganya mengandung kuersetin, rutin, asam ursolat, dan antosianin (pigmen merah)",
+      "Catatan: manfaat tersebut belum terbukti melalui uji klinis pada manusia"
+    ],
+    "manfaat_edukatif": "Mengenalkan perbedaan bunga tunggal dan bunga majemuk, serta bunga dengan jumlah bagian kelipatan 4 (4 mahkota, 4 kelopak, 4 benang sari).",
+    "fakta_menarik": "Bunga soka kaya nektar sehingga sering dikunjungi kupu-kupu.",
+    "sumber": [
+      "POWO - Plants of the World Online (Kew), https://powo.science.kew.org",
+      "Baliga, M. S., & Kurian, P. J. (2012). Ixora coccinea Linn.: Traditional uses, phytochemistry and pharmacology. Chinese Journal of Integrative Medicine, 18(1), 72-79. https://doi.org/10.1007/s11655-011-0881-3"
+    ]
+  },
+  "Melati_Jepang": {
+    "nama_lokal": "Melati Jepang",
+    "nama_ilmiah": "Pseuderanthemum reticulatum",
+    "famili": "Acanthaceae",
+    "asal": "Kepulauan Pasifik, tanaman introduksi di Indonesia",
+    "deskripsi_morfologi": "Melati jepang merupakan perdu tegak setinggi sekitar 1-2 m. Daunnya tunggal, letaknya berhadapan, berbentuk lonjong meruncing, berwarna hijau dengan urat kekuningan; daun muda sering tampak kuning.",
+    "struktur_mahkota": "Mahkota berupa tabung ramping dengan 5 cuping yang terbuka datar. Warnanya putih dengan bintik-bintik ungu kemerahan di bagian tengah.",
+    "struktur_bunga": {
+      "kelengkapan": "Bunga lengkap: memiliki kelopak, mahkota, benang sari, dan putik",
+      "mahkota": "5 cuping mahkota terbuka datar di ujung tabung mahkota yang ramping",
+      "warna": "Putih dengan bintik-bintik ungu kemerahan di bagian tengah",
+      "benang_sari": "2 buah",
+      "putik": "1 buah",
+      "kelopak": "5 helai kecil berwarna hijau"
+    },
+    "ciri_pembeda": "Bunga kecil (sekitar 2 cm) berwarna putih dengan bintik ungu kemerahan di tengah; daunnya sering berurat kuning, terutama daun muda.",
+    "spesies_varietas": [
+      "Pseuderanthemum reticulatum (melati jepang)",
+      "Kerabat satu genus: Pseuderanthemum carruthersii, P. laxiflorum (bunga ungu)"
+    ],
+    "manfaat": [
+      "Tanaman hias dan tanaman pagar",
+      "Secara tradisional digunakan untuk meredakan demam, sakit kepala, pilek, dan sakit punggung (Sheela & Vimala, 2021)",
+      "Pigmen antosianin dari daunnya menunjukkan aktivitas antioksidan yang kuat pada uji DPPH (IC50 6,94 µg/mL) (Sheela & Vimala, 2021)",
+      "Ekstrak daunnya menunjukkan toksisitas rendah terhadap sel darah manusia pada uji laboratorium (Sheela & Vimala, 2021)",
+      "Catatan: penelitian tentang melati jepang masih sangat terbatas dan baru pada tahap laboratorium"
+    ],
+    "manfaat_edukatif": "Menunjukkan bahwa nama lokal bisa menyesatkan (bukan melati dan bukan dari Jepang), sehingga nama ilmiah penting untuk identifikasi tumbuhan; juga mengenalkan corak pada mahkota yang umumnya berperan sebagai penanda arah nektar bagi serangga.",
+    "fakta_menarik": "Walau bernama 'melati jepang', tanaman ini bukan kerabat melati (Jasminum) dan bukan berasal dari Jepang. Justru satu famili dengan kencana ungu (Acanthaceae).",
+    "sumber": [
+      "POWO - Plants of the World Online (Kew), https://powo.science.kew.org",
+      "Sheela, S. M., & Vimala, J. R. (2021). Proximate analysis, antioxidant property and cytotoxicity assessment of Pseuderanthemum reticulatum leaves. Oriental Journal of Chemistry, 37(4), 984-990. https://doi.org/10.13005/ojc/370428"
+    ]
+  },
+  "Ruellia": {
+    "nama_lokal": "Kencana Ungu",
+    "nama_ilmiah": "Ruellia simplex",
+    "famili": "Acanthaceae",
+    "asal": "Meksiko, Karibia, dan Amerika Selatan; tanaman introduksi di Indonesia",
+    "deskripsi_morfologi": "Kencana ungu merupakan perdu atau herba tegak setinggi sekitar 0,5-1 m. Batangnya berwarna hijau keunguan. Daunnya tunggal, letaknya berhadapan, berbentuk lanset sempit dan memanjang.",
+    "struktur_mahkota": "Mahkota terdiri dari 5 helai yang menyatu membentuk corong, berwarna ungu kebiruan dengan ujung membulat dan agak bergelombang. Benang sari dan putik tersembunyi di dalam tabung mahkota.",
+    "struktur_bunga": {
+      "kelengkapan": "Bunga lengkap: memiliki kelopak, mahkota, benang sari, dan putik",
+      "mahkota": "5 helai menyatu membentuk corong/terompet, ujung membulat dan agak bergelombang, tipis",
+      "warna": "Ungu kebiruan dengan garis urat lebih gelap ke arah tengah",
+      "kelopak": "5 helai kecil, ramping, berwarna hijau",
+      "benang_sari": "4 buah, tersembunyi di dalam tabung mahkota",
+      "putik": "1 buah, tangkai putik panjang di dalam tabung mahkota"
+    },
+    "ciri_pembeda": "Bunga berbentuk corong ungu kebiruan berukuran sekitar 4-5 cm yang tumbuh satu-satu pada perdu; satu famili dengan melati jepang (Acanthaceae), tetapi bunganya jauh lebih besar dan berwarna ungu. Berbeda dengan tabebuya yang tumbuh di pohon dan bunganya bergerombol.",
+    "spesies_varietas": [
+      "Varietas bunga ungu (paling umum)",
+      "Varietas bunga merah muda dan putih",
+      "Kultivar kerdil 'Katie'",
+      "Kerabat dekat: Ruellia tuberosa (pletekan), sering tertukar"
+    ],
+    "manfaat": [
+      "Tanaman hias dan pembatas taman",
+      "Bunganya mengandung flavonoid, alkaloid, tanin, dan terpenoid, serta menunjukkan aktivitas antioksidan pada uji DPPH (Nguyen dkk.)",
+      "Ekstraknya menunjukkan aktivitas antioksidan serta menghambat enzim alfa-glukosidase dan alfa-amilase (enzim pencernaan karbohidrat yang berkaitan dengan kadar gula darah) pada uji laboratorium (Kanwal dkk., 2024; diteliti dengan nama sinonim Ruellia tweediana)",
+      "Catatan: banyak klaim khasiat 'kencana ungu' di internet sebenarnya merujuk pada Ruellia tuberosa (pletekan), spesies yang berbeda. Penelitian tentang Ruellia simplex masih terbatas dan baru tahap laboratorium"
+    ],
+    "manfaat_edukatif": "Mengenalkan mahkota bunga yang menyatu (berlekatan) sebagai pembanding mahkota yang terpisah seperti kembang sepatu, serta konsep umur bunga yang hanya mekar satu hari.",
+    "fakta_menarik": "Setiap bunga hanya mekar satu hari, lalu gugur dan diganti bunga baru keesokan harinya.",
+    "sumber": [
+      "POWO - Plants of the World Online (Kew): Ruellia tweedieana Griseb. adalah sinonim Ruellia simplex, https://powo.science.kew.org/taxon/54679-1",
+      "Kanwal, S., Ahmad, S., Begum, M. Y., Siddiqua, A., Rao, H., Ghalloo, B. A., Shahzad, M. N., Ahmad, I., & Khan, K. R. (2024). Chemical profiling, in-vitro biological evaluation and molecular docking studies of Ruellia tweediana: An unexplored plant. Saudi Pharmaceutical Journal, 32(2), 101939.",
+      "Nguyen Van Kiet, Nguyen Thi Mai Thanh, Hoang Thi Phuong Thao, Mac Gia Linh, & Tran Thi Thuy An. Investigating total flavonoid content and antioxidance of ethanol extracts from Ruellia simplex C.Wright. https://vjol.vista.gov.vn/dthu/article/view/128595"
+    ]
+  },
+  "Tabebuya": {
+    "nama_lokal": "Tabebuya",
+    "nama_ilmiah": "Tabebuia spp. / Handroanthus spp. [sesuaikan dengan warna di dataset]",
+    "famili": "Bignoniaceae",
+    "asal": "Amerika Tengah dan Selatan, tanaman introduksi di Indonesia",
+    "deskripsi_morfologi": "Tabebuya merupakan pohon yang dapat tumbuh hingga belasan meter. Daunnya majemuk menjari, umumnya terdiri dari 5 anak daun. Pada musim kemarau daunnya banyak gugur, lalu pohon berbunga lebat.",
+    "struktur_mahkota": "Mahkota terdiri dari 5 helai yang menyatu membentuk terompet atau lonceng besar (5-8 cm), dengan 5 cuping di ujung yang tepinya berkerut.",
+    "struktur_bunga": {
+      "kelengkapan": "Bunga lengkap: memiliki kelopak, mahkota, benang sari, dan putik",
+      "mahkota": "5 helai menyatu membentuk terompet/lonceng, ujungnya 5 cuping dengan tepi berkerut",
+      "kelopak": "Menyatu berbentuk tabung pendek",
+      "benang_sari": "4 benang sari fertil (2 panjang, 2 pendek) ditambah 1 benang sari mandul (staminodium)",
+      "putik": "1 buah, kepala putik bercabang 2"
+    },
+    "ciri_pembeda": "Bunga berbentuk terompet besar (5-8 cm) dengan tepi berkerut, tumbuh bergerombol di pohon; sering mekar serempak saat daun gugur sehingga pohon tampak penuh bunga. Berbeda dengan kencana ungu yang tumbuh satu-satu pada perdu rendah.",
+    "spesies_varietas": [
+      "Tabebuia rosea (merah muda)",
+      "Tabebuia roseo-alba (putih)",
+      "Handroanthus chrysotrichus (kuning, dulu masuk genus Tabebuia)"
+    ],
+    "manfaat": [
+      "Pohon peneduh dan penghias jalan kota",
+      "Di Kolombia, Tabebuia rosea digunakan secara tradisional untuk mengatasi penyakit kulit seperti gatal dan infeksi jamur (Jiménez-González dkk., 2018)",
+      "Ekstrak daun dan kulit batang bagian dalam Tabebuia rosea menunjukkan aktivitas antioksidan, antiinflamasi, dan menghambat pertumbuhan beberapa sel kanker pada uji laboratorium (Jiménez-González dkk., 2018)",
+      "Fraksi ekstrak bunganya juga menunjukkan aktivitas antioksidan dan antiinflamasi (Solomon dkk., 2016)",
+      "Catatan: seluruh hasil tersebut masih berupa uji laboratorium (in vitro), belum diuji pada manusia"
+    ],
+    "manfaat_edukatif": "Mengenalkan daun majemuk menjari serta hubungan antara musim dan waktu berbunga pada tumbuhan (gugur daun lalu berbunga serempak).",
+    "fakta_menarik": "Karena mekar serempak dan bunganya berguguran menutupi tanah, tabebuya sering dijuluki 'sakura Indonesia'.",
+    "sumber": [
+      "POWO - Plants of the World Online (Kew), https://powo.science.kew.org",
+      "Jiménez-González, F. J., Vélez-Gómez, J. M., Melchor-Moncada, J. J., Veloza, L. A., & Sepúlveda-Arias, J. C. (2018). Antioxidant, anti-inflammatory, and antiproliferative activity of extracts obtained from Tabebuia rosea (Bertol.) DC. Pharmacognosy Magazine, 14(55s), S25-S31. https://doi.org/10.4103/pm.pm_624_17",
+      "Solomon, S., Senthamilselvi, M. M., & Muruganantham, N. (2016). Anti-oxidant and anti-inflammatory activity of Tabebuia rosea (flowers). Journal of Bioscience and Applied Research, 2(9), 621-625. https://doi.org/10.21608/jbaar.2016.109003"
+    ]
+  }
+}
