@@ -208,5 +208,34 @@
       "Jiménez-González, F. J., Vélez-Gómez, J. M., Melchor-Moncada, J. J., Veloza, L. A., & Sepúlveda-Arias, J. C. (2018). Antioxidant, anti-inflammatory, and antiproliferative activity of extracts obtained from Tabebuia rosea (Bertol.) DC. Pharmacognosy Magazine, 14(55s), S25-S31. https://doi.org/10.4103/pm.pm_624_17",
       "Solomon, S., Senthamilselvi, M. M., & Muruganantham, N. (2016). Anti-oxidant and anti-inflammatory activity of Tabebuia rosea (flowers). Journal of Bioscience and Applied Research, 2(9), 621-625. https://doi.org/10.21608/jbaar.2016.109003"
     ]
+  },
+  "Flamboyan": {
+    "nama_lokal": "Flamboyan",
+    "nama_ilmiah": "Delonix regia",
+    "famili": "Fabaceae (subfamili Caesalpinioideae)",
+    "asal": "Madagaskar; kini ditanam luas di daerah tropis, termasuk Indonesia",
+    "deskripsi_morfologi": "Pohon berukuran sedang hingga besar dengan tajuk payung yang melebar. Daunnya majemuk menyirip ganda (bipinnate) dengan banyak anak daun kecil.",
+    "struktur_mahkota": "Lima helai mahkota. Helai atas (standar) paling besar dan melebar, sering memiliki bercak putih atau kekuningan di pangkalnya.",
+    "struktur_bunga": {
+      "kelengkapan": "Bunga lengkap: memiliki kelopak, mahkota, benang sari, dan putik",
+      "kelopak": "5 helai menyatu di pangkal, berwarna hijau kecokelatan",
+      "mahkota": "5 helai; helai atas (standar) paling besar dan melebar; warna merah-oranye atau kuning",
+      "benang_sari": "Banyak, berwarna merah atau kuning, menjulur keluar dari bunga",
+      "putik": "1 buah, tangkai putik panjang"
+    },
+    "ciri_pembeda": "Bunga merah-oranye cerah dengan helai mahkota atas yang besar, tumbuh bergerombol di ujung cabang; daunnya menyirip ganda dan polongnya panjang berwarna cokelat tua saat matang.",
+    "spesies_varietas": [
+      "Delonix regia (merah-oranye, paling umum)",
+      "Delonix regia var. flavida (kuning)"
+    ],
+    "manfaat": [
+      "Pohon peneduh jalan dan taman",
+      "Catatan: manfaat kesehatan belum diisi dari jurnal (perlu pencarian dan verifikasi)"
+    ],
+    "manfaat_edukatif": "Mengenalkan daun majemuk menyirip ganda dan mahkota yang tidak seragam (helai atas lebih besar), ciri umum famili Fabaceae.",
+    "fakta_menarik": "Flamboyan dikenal sebagai 'flame tree' karena bunganya tampak seperti nyala api dari kejauhan saat mekar serempak.",
+    "sumber": [
+      "POWO - Plants of the World Online (Kew), https://powo.science.kew.org"
+    ]
   }
 }

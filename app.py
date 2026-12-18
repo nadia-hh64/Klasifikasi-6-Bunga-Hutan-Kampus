@@ -43,7 +43,8 @@ def prediksi(img):
 st.title("🌸 Kenali Bunga di Hutan Kampus")
 st.write("Foto mahkota bunga dari dekat, lalu sistem akan mengenali jenisnya "
          "dan menampilkan informasi edukatif.")
-st.caption("Bunga yang dikenali: Bougenville, Kembang Sepatu, Soka, Melati Jepang, Kencana Ungu, Tabebuya")
+st.caption("Bunga yang dikenali: Bougenville, Kembang Sepatu, Soka, Melati Jepang, "
+           "Kencana Ungu, Tabebuya, Flamboyan")
 
 sumber = st.radio("Ambil gambar dari:", ["Upload foto", "Kamera"], horizontal=True)
 if sumber == "Upload foto":
@@ -62,8 +63,9 @@ label, yakin = hasil[0]
 label2, yakin2 = hasil[1]
 
 if yakin < AMBANG:
-    st.warning("🌼 **Bunga belum dikenali.** Sistem saat ini hanya mengenali 6 jenis bunga: "
-               "bougenville, kembang sepatu, soka, melati jepang, kencana ungu, dan tabebuya. "
+    st.warning("🌼 **Bunga belum dikenali.** Sistem saat ini hanya mengenali 7 jenis bunga: "
+               "bougenville, kembang sepatu, soka, melati jepang, kencana ungu, tabebuya, "
+               "dan flamboyan. "
                "Kalau ini salah satunya, coba foto lebih dekat ke mahkota bunga dengan pencahayaan cukup.")
     st.caption(f"Keyakinan tertinggi: {yakin:.0%} (ambang {AMBANG:.0%})")
     st.stop()
