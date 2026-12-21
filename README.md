@@ -67,14 +67,15 @@ Pemisahan ini disengaja. CNN hanya dipakai untuk mengenali jenis bunga. Informas
 
 ### Hasil Evaluasi
 
-| Model | Akurasi | F1-score macro | Ukuran file |
-|---|---|---|---|
-| EfficientNetB0 (terpilih) | [ISI] | [ISI] | [ISI] |
-| DenseNet121 | [ISI] | [ISI] | [ISI] |
-| ResNet50V2 | [ISI] | [ISI] | [ISI] |
-| MobileNetV2 | [ISI] | [ISI] | [ISI] |
+| Peringkat | Model | Akurasi | Precision | Recall | F1-score macro | Epoch | Waktu training (detik) | Ukuran (MB) |
+|---|---|---|---|---|---|---|---|---|
+| 1 | EfficientNetB0 (terpilih) | 98,4% | 0,980 | 0,981 | 0,980 | 20 | 1165 | 17,2 |
+| 2 | DenseNet121 | 97,7% | 0,975 | 0,965 | 0,970 | 20 | 1872 | 29,8 |
+| 3 | MobileNetV2 | 96,6% | 0,951 | 0,964 | 0,956 | 20 | 796 | 9,7 |
+| 4 | ResNet50V2 | 95,6% | 0,952 | 0,946 | 0,948 | 20 | 1437 | 95,1 |
 
-Ambang keyakinan (AMBANG) ditentukan dari histogram keyakinan pada data uji: **[ISI]**.
+Pemilihan model dilakukan berdasarkan F1-score macro, lalu akurasi. EfficientNetB0 unggul di kedua metrik tersebut dan ukuran filenya paling kecil di antara model dengan performa tinggi.
+Ambang keyakinan (AMBANG) ditentukan dari histogram keyakinan pada data uji: 0.5.
 
 ## Knowledge Base
 
