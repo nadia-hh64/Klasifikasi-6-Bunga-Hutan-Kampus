@@ -49,12 +49,12 @@ Sistem terdiri dari enam tahap:
 flowchart TB
     subgraph TRAIN[Tahap training di notebook]
         direction LR
-        D1[dataset_raw: 7 folder kelas] --> D2[Pembagian data 70/15/15]
+        D1[Dataset dataset_raw: 7 folder kelas] --> D2[Pembagian data 70/15/15]
         D2 --> D3[Augmentasi hanya data latih]
         D3 --> D4[Basis EfficientNetB0 dengan bobot ImageNet, dibekukan]
         D4 --> D5[GlobalAveragePooling, Dropout 0.3, Dense 7 softmax]
         D5 --> D6[Adam lr 1e-3, EarlyStopping]
-        D6 --> D7[(model_bunga.keras)]
+        D6 --> D7[File model: model_bunga.keras]
     end
 
     subgraph INFER[Tahap inferensi di aplikasi Streamlit]
@@ -62,7 +62,7 @@ flowchart TB
         I1[Foto dari upload atau kamera] --> I2[Ubah ke RGB 224 x 224]
         I2 --> I3[Prediksi CNN]
         I3 --> I4{Keyakinan >= AMBANG?}
-        I4 -- ya --> I5[(knowledge_base.json)]
+        I4 -- ya --> I5[File knowledge base: knowledge_base.json]
         I5 --> I6[Tampilan 5 tab informasi]
         I4 -- tidak --> I7[Bunga belum dikenali]
     end
