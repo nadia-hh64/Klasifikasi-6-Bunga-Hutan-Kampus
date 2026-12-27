@@ -26,6 +26,19 @@ Di hutan kampus banyak tanaman berbunga, tetapi jarang ada label nama. Mahasiswa
 | Tabebuya | *Tabebuia* / *Handroanthus* spp. | Bignoniaceae |
 | Flamboyan | *Delonix regia* | Fabaceae |
 
+## Sumber Dataset per Kelas
+
+| Kelas | Sumber |
+|---|---|
+| Bougenville | https://www.kaggle.com/datasets/aksha05/flower-image-dataset?select=flowers |
+| Kembang Sepatu | https://www.kaggle.com/datasets/bogdancretu/flower299 |
+| Soka | https://www.kaggle.com/datasets/bogdancretu/flower299 |
+| Melati Jepang | https://www.inaturalist.org/taxa/1378512-Pseuderanthemum-maculatum |
+| Kencana Ungu | https://www.gbif.org/occurrence/search?occurrenceStatus=DETECTED&taxonKey=4TNKD&publishingOrg=da86174a-a605-43a4-a5e8-53d484152cd3&mediaType=StillImage |
+| Tabebuya | https://www.gbif.org/occurrence/search?occurrenceStatus=DETECTED&taxonKey=549MF&mediaType=StillImage&publishingOrg=da86174a-a605-43a4-a5e8-53d484152cd3 |
+| Flamboyan | https://www.gbif.org/occurrence/search?occurrenceStatus=DETECTED&taxonKey=34H4K&publishingOrg=da86174a-a605-43a4-a5e8-53d484152cd3&mediaType=StillImage |
+
+Dataset lengkap tidak disertakan di repositori karena ukurannya besar. Untuk menjalankan ulang training, unduh foto dari setiap sumber dan letakkan di folder `dataset_raw/` sesuai nama kelasnya.
 ## Sumber Data
 
 - **Roboflow dan iNaturalist**, hanya gambar dengan lisensi Creative Commons.
